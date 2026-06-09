@@ -1,0 +1,13 @@
+.hero { min-height: 100vh; display: flex; align-items: center; padding: 8rem 2rem 4rem; position: relative; overflow: hidden; }
+.hero-bg { position: absolute; inset: 0; pointer-events: none; }
+.hero-orb { position: absolute; border-radius: 50%; filter: blur(120px); opacity: 0.18; }
+.hero-orb1 { width: 600px; height: 600px; background: var(--blue); top: -200px; left: -100px; }
+.hero-orb2 { width: 400px; height: 400px; background: var(--cyan); bottom: 0; right: -100px; }
+.hero-grid { position: absolute; inset: 0; background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px); background-size: 48px 48px; opacity: 0.25; }
+.hero-content { max-width: 800px; margin: 0 auto; position: relative; z-index: 1; width: 100%; }
+.hero-tag { display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--mono); font-size: 0.8rem; color: var(--cyan); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1.5rem; opacity: 0; animation: fadeUp 0.6s 0.2s forwards; }
+.hero-tag::before { content: ''; width: 24px; height: 1px; background: var(--cyan); }
+.hero-name { font-family: var(--serif); font-size: clamp(3.5rem, 9vw, 7rem); line-height: 0.95; color: var(--white); margin-bottom: 1.5rem; opacity: 0; animation: fadeUp 0.8s 0.4s forwards; }
+.hero-name em { font-style: italic; color: var(--blue2); }
+.hero-desc { max-width: 540px; color: var(--muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 2.5rem; opacity: 0; animation: fadeUp 0.6s 0.6s forwards; }
+.hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; opacity: 0; animation: fadeUp 0.6s 0.8s forwards; }

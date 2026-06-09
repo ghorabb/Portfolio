@@ -1,0 +1,5 @@
+.edu-list { display: flex; flex-direction: column; gap: 1.5rem; }
+.edu-card { background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--blue); border-radius: 0 8px 8px 0; padding: 1.5rem 2rem; transition: background 0.3s; }
+.edu-card:hover { background: var(--bg3); }
+.edu-title { color: var(--white); font-weight: 600; font-size: 1.05rem; margin-bottom: 0.35rem; }
+.edu-sub { color: var(--muted); font-size: 0.9rem; font-family: var(--mono); }

@@ -1,0 +1,50 @@
+.contact-inner {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 4rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-inner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at 50% 0%,
+    rgba(79, 142, 247, 0.08),
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.contact-inner h2 {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+
+.contact-inner p {
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+  font-size: 1.05rem;
+}
+
+.contact-email,
+.contact-phone {
+  font-family: var(--mono);
+  font-size: 0.95rem;
+  color: var(--cyan);
+  display: block;
+}
+
+.contact-email {
+  margin-bottom: 0.75rem;
+}
+
+.contact-phone {
+  margin-bottom: 2rem;
+}
